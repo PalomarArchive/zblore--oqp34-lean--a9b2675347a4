@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "QuantumCorrelations.theorem_A",
+    "QuantumCorrelations.theorem_A_closure",
+    "QuantumCorrelations.theorem_B",
+    "QuantumCorrelations.theorem_B_closure"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}
